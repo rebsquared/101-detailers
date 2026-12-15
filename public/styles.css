@@ -268,3 +268,99 @@ footer > p { margin: 0; font-size: 1.02rem; }
   .hero { background: url("/assets/101-detailers-hero.jpeg") center/cover no-repeat; }
   .hero-art { animation: none; transform: none; will-change: auto; }
 }
+
+
+/* 2026 visual polish: preserve the 101 Detailers palette, add depth and clearer framing. */
+:where(.call-button,.outline-button,.text-button,.install-button,.submit-button,
+       .hero-actions a,.service-card a,.review-actions a,.showcase-controls button) {
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease,
+              background-color .18s ease, filter .18s ease;
+}
+.call-button,.submit-button,.hero-actions .call-button,.call-button.compact {
+  border: 1px solid rgba(255,231,173,.92);
+  background: linear-gradient(180deg,#ffe6a5 0%,#ffd77a 24%,#f4ad27 68%,#d88d12 100%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.78),
+              inset 0 -3px 0 rgba(111,65,5,.22),
+              0 7px 0 #9c650f,
+              0 12px 25px rgba(244,173,39,.22);
+  text-shadow: 0 1px 0 rgba(255,255,255,.22);
+}
+.outline-button,.text-button,.install-button {
+  border: 1px solid rgba(174,204,228,.58);
+  background: linear-gradient(180deg,rgba(38,65,88,.96),rgba(9,23,36,.98));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.14),
+              inset 0 -2px 0 rgba(0,0,0,.28),
+              0 5px 0 #030a11,
+              0 10px 22px rgba(0,0,0,.25);
+}
+.call-button:hover,.submit-button:hover,.hero-actions .call-button:hover,
+.call-button.compact:hover,.outline-button:hover,.text-button:hover,
+.install-button:hover,.service-card a:hover,.review-actions a:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+.call-button:hover,.submit-button:hover,.hero-actions .call-button:hover,
+.call-button.compact:hover {
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.82),
+              inset 0 -3px 0 rgba(111,65,5,.18),
+              0 9px 0 #9c650f,
+              0 17px 30px rgba(244,173,39,.3);
+}
+.outline-button:hover,.text-button:hover,.install-button:hover {
+  border-color: var(--amber-highlight);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.18),
+              inset 0 -2px 0 rgba(0,0,0,.24),
+              0 7px 0 #030a11,
+              0 15px 26px rgba(0,0,0,.32);
+}
+.call-button:active,.submit-button:active,.outline-button:active,
+.text-button:active,.install-button:active,.service-card a:active {
+  transform: translateY(3px);
+  box-shadow: inset 0 2px 5px rgba(0,0,0,.2),0 2px 0 rgba(0,0,0,.35);
+}
+:where(a,button,input,select,textarea):focus-visible {
+  outline: 3px solid var(--amber-highlight);
+  outline-offset: 4px;
+}
+.service-card,.showcase-card,.experience,.reviews-shell,.quote-section,
+.app-panel,.service-area-cities {
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.055),
+              0 18px 48px rgba(0,0,0,.2);
+}
+.service-card {
+  border-color: rgba(141,168,191,.34);
+  background: linear-gradient(150deg,rgba(21,42,59,.98),rgba(7,17,27,.99));
+}
+.service-card.featured {
+  border-color: rgba(255,215,122,.58);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.13),
+              0 20px 54px rgba(0,0,0,.28),
+              0 0 34px rgba(106,167,220,.09);
+}
+.showcase-card {
+  border-color: rgba(141,168,191,.4);
+  box-shadow: 0 18px 42px rgba(0,0,0,.28);
+}
+.showcase-card img { transition: transform .45s ease, filter .45s ease; }
+.showcase-card:hover img { transform: scale(1.025); filter: saturate(1.06); }
+.showcase-card figcaption {
+  background: linear-gradient(180deg,rgba(13,25,37,.96),rgba(5,10,16,.99));
+  border-top: 1px solid rgba(141,168,191,.16);
+}
+.showcase-controls button {
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12),0 5px 0 #030a11,
+              0 10px 20px rgba(0,0,0,.24);
+}
+.experience,.reviews-shell,.quote-section {
+  border: 1px solid rgba(141,168,191,.3);
+}
+.service-area-cities span {
+  border: 1px solid rgba(141,168,191,.2);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.045);
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(.call-button,.outline-button,.text-button,.install-button,.submit-button,
+         .hero-actions a,.service-card a,.review-actions a,.showcase-controls button,
+         .showcase-card img) { transition: none !important; }
+  .showcase-card:hover img { transform: none; }
+}
