@@ -409,3 +409,10 @@ footer > p { margin: 0; font-size: 1.02rem; }
   box-shadow: inset 0 2px 5px rgba(0,0,0,.24),0 2px 0 rgba(0,0,0,.4);
 }
 @media (prefers-reduced-motion: reduce) { .mobile-actions a { transition: none !important; } }
+
+/* Conversion clarity: required/optional form hints and a readable review quote. */
+.field-hint { margin-left:5px; color:#607689; font-size:.7rem; font-weight:700; letter-spacing:.02em; text-transform:uppercase; }
+.review-quote { margin:26px 0 18px; padding:24px 28px; border-left:4px solid var(--amber); border-radius:0 18px 18px 0; background:rgba(255,255,255,.055); color:#f2f6fa; font-size:clamp(1.1rem,2.2vw,1.45rem); line-height:1.65; }
+.review-attribution { color:#c3d0db; font-size:.92rem; }
+.review-attribution span { margin-right:10px; color:#ffd45f; letter-spacing:.12em; }
+@media(max-width:700px){.review-quote{padding:20px;font-size:1.05rem}}
