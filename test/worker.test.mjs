@@ -94,6 +94,6 @@ test("injects Blake Sardella’s verified Google review on the homepage", async 
   assert.match(html, /A customer’s words say it best/);
   assert.match(html, /Blake Sardella · Google Review/);
   assert.doesNotMatch(html, /101 Detailers Customer|Show-ready shine|Deep shine/);
-  assert.match(html, /tel:\\+15419921565/);
-  assert.doesNotMatch(html, /tel:\\+15419921237/);
+  assert.match(html, /tel:\+15419921565/);
+  assert.doesNotMatch(html, /tel:\+15419921237/);
 });
