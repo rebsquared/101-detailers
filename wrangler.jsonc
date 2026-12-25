@@ -6,13 +6,23 @@
     "directory": "./public",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": [
+      "/api/*"
+    ]
   },
   "send_email": [
     {
       "name": "QUOTE_EMAIL",
       "destination_address": "rebsquared@gmail.com",
-      "allowed_sender_addresses": ["info@101detailers.com"]
+      "allowed_sender_addresses": [
+        "info@101detailers.com"
+      ]
+    }
+  ],
+  "analytics_engine_datasets": [
+    {
+      "binding": "CONVERSIONS",
+      "dataset": "101_detailers_conversions"
     }
   ]
 }
