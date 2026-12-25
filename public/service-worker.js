@@ -1,4 +1,4 @@
-const CACHE = "101-detailers-brand-v20";
+const CACHE = "101-detailers-brand-v21";
 const APP_SHELL = [
   "/",
   "/app.html",
