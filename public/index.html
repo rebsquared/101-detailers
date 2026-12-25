@@ -27,7 +27,7 @@
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" href="/assets/icons/icon-192.png" />
     <link rel="apple-touch-icon" href="/assets/icons/icon-192.png" />
-    <link rel="stylesheet" href="/styles.css?v=17" />
+    <link rel="stylesheet" href="/styles.css?v=18" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -364,22 +364,19 @@
         </ol>
       </section>
 
-      <section
-        class="reviews-shell section-tight"
-        id="reviews"
-        aria-labelledby="reviews-title"
-      >
-        <div>
-          <p class="eyebrow">Customer reviews</p>
-          <h2 id="reviews-title">Verified reviews are coming next.</h2>
-          <p>
-            We’re preparing a selected set of verified reviews from the official
-            101 Detailers profile. No placeholder testimonial is presented as a
-            customer statement.
-          </p>
-        </div>
-        <div class="review-actions"><a class="outline-button" href="tel:+15419921565">Call 101 Detailers</a><a class="text-button" href="sms:+15419921565">Text for a quote</a></div>
-      </section>
+      <section class="reviews-shell section-tight" id="reviews" aria-labelledby="reviews-title">
+  <div class="reviews-intro">
+    <p class="eyebrow">Customer review</p>
+    <h2 id="reviews-title">A customer’s words say it best.</h2>
+    <p>Real feedback shared by a 101 Detailers customer on Google.</p>
+    <blockquote class="review-quote">“This guy gets it done right! He’s made my baby look like I just bought it! Highly would get your details in with 101 detailers!!”</blockquote>
+    <p class="review-attribution"><span aria-label="5 out of 5 stars">★★★★★</span> <strong>Blake Sardella</strong> · Google Review</p>
+  </div>
+  <div class="review-actions">
+    <a class="outline-button" href="tel:+15419921565">Call 101 Detailers</a>
+    <a class="text-button" href="sms:+15419921565">Text for a quote</a>
+  </div>
+</section>
 
 
 
@@ -400,13 +397,13 @@
         >
           <label>Name<input name="name" autocomplete="name" required /></label
           ><label
-            >Mobile number<input
+            >Mobile number <span class="field-hint">Required</span><input
               name="phone"
               type="tel"
               autocomplete="tel"
               required /></label
           ><label
-            >Vehicle<input
+            >Vehicle <span class="field-hint">Required</span><input
               name="vehicle"
               placeholder="Year, make, model"
               required /></label
@@ -418,15 +415,16 @@
               <option>Not sure yet</option>
             </select></label
           ><label
-            >ZIP / service location<input
+            >City or ZIP code <span class="field-hint">Required</span><input
               name="location"
               autocomplete="postal-code"
+              placeholder="City or ZIP code"
               required /></label
-          ><label>Preferred date<input name="date" type="date" /></label
+          ><label>Preferred date <span class="field-hint">Optional</span><input name="date" type="date" /></label
           ><label class="form-trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label><input id="quote-loaded-at" name="submitted_at" type="hidden" /><input name="utm_source" type="hidden" /><input name="utm_medium" type="hidden" /><input name="utm_campaign" type="hidden" /><button class="submit-button" type="submit">Request My Quote</button>
           <p class="form-status" id="quote-status" role="status" aria-live="polite"></p>
           <p class="fineprint">
-            We’ll contact you to confirm pricing, availability, and your appointment.
+            By sending this request, you agree we may call or text you about this quote. Your request is not an appointment confirmation.
           </p>
         </form>
       </section>
@@ -481,7 +479,7 @@
     <script>
       if ("serviceWorker" in navigator)
         window.addEventListener("load", () =>
-          navigator.serviceWorker.register("/service-worker.js?v=18", { updateViaCache: "none" }).then((registration) => registration.update()),
+          navigator.serviceWorker.register("/service-worker.js?v=19", { updateViaCache: "none" }).then((registration) => registration.update()),
         );
       let installPrompt;
       const installButtons = [
